@@ -1,0 +1,331 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800;900&display=swap');
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0e0e10;
+    color: white;
+    font-family: 'Barlow', sans-serif;
+}
+
+/* NAVEGAÇÃO */
+.navegacao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+}
+
+.navegacao h1 {
+    color: #FFD60A;
+    font-size: 36px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.navegacao nav {
+    display: flex;
+    gap: 35px;
+}
+
+.navegacao li {
+    list-style: none;
+}
+
+.navegacao a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.navegacao a:hover {
+    color: #FFD60A;
+}
+
+/* INÍCIO */
+.inicio {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 8%;
+    min-height: 550px;
+}
+
+.inicio > div:first-child {
+    width: 55%;
+}
+
+.inicio h3 {
+    display: inline-block;
+    color: #FFD60A;
+    border: 1px solid #FFD60A;
+    border-radius: 25px;
+    padding: 9px 20px;
+    margin-bottom: 25px;
+    font-size: 17px;
+}
+
+.inicio h2 {
+    font-size: 65px;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.inicio h2:nth-of-type(3),
+.inicio h2:nth-of-type(4) {
+    color: #FFD60A;
+}
+
+.inicio p {
+    color: #bdbdc2;
+    font-size: 19px;
+    line-height: 1.6;
+    margin: 25px 0;
+    max-width: 550px;
+}
+
+/* BOTÕES */
+button {
+    background-color: #FFD60A;
+    color: #0e0e10;
+    border: none;
+    padding: 16px 28px;
+    border-radius: 30px;
+    font-family: 'Barlow', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: white;
+}
+
+.inicio button:last-child {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    margin-left: 12px;
+}
+
+.inicio button:last-child:hover {
+    background-color: #1a1a1f;
+}
+
+/* CÍRCULO E LATA */
+.circulo {
+    width: 430px;
+    height: 430px;
+    background-color: #FFD60A;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 30px;
+}
+
+.circulo img {
+    width: 330px;
+    height: auto;
+    object-fit: contain;
+    transform: rotate(12deg);
+}
+
+/* LINHA AMARELA */
+.linha {
+    background-color: #FFD60A;
+    color: #0e0e10;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    padding: 22px;
+}
+
+.linha h2 {
+    font-size: 23px;
+    font-weight: 900;
+}
+
+/* BENEFÍCIOS */
+.beneficios {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.beneficios > h2 {
+    font-size: 42px;
+    font-weight: 900;
+    margin-bottom: 50px;
+}
+
+.beneficios > div {
+    display: flex;
+    gap: 30px;
+}
+
+.beneficios > div > div {
+    background-color: #1a1a1f;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: left;
+    flex: 1;
+}
+
+.beneficios img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    margin-bottom: 25px;
+}
+
+.beneficios h2 {
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.beneficios p {
+    color: #bdbdc2;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* SABOR */
+.sabor {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    padding: 90px 8%;
+}
+
+.sabor div {
+    flex: 1;
+}
+
+.sabor .quadrado {
+    background-color: #FFD60A;
+    height: 430px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+}
+
+.sabor img {
+    width: 85%;
+    max-width: 400px;
+}
+
+.sabor h2 {
+    font-size: 43px;
+    font-weight: 900;
+    line-height: 1.1;
+}
+
+.sabor h2:first-child {
+    color: #FFD60A;
+}
+
+.sabor p {
+    color: #bdbdc2;
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 25px 0;
+}
+
+.sabor ul {
+    list-style: none;
+}
+
+.sabor li {
+    margin: 18px 0;
+    font-size: 18px;
+}
+
+.sabor li::before {
+    content: "✓";
+    color: #FFD60A;
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+/* DEPOIMENTOS */
+.depoimentos {
+    padding: 90px 8%;
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.depoimentos > h2 {
+    width: 100%;
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 30px;
+}
+
+.depoimentos > div {
+    background-color: #1a1a1f;
+    padding: 40px;
+    border-radius: 15px;
+    flex: 1;
+}
+
+.depoimentos p {
+    color: #bdbdc2;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* COMPRAS */
+.compras {
+    background-color: #FFD60A;
+    color: #0e0e10;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.compras h2 {
+    font-size: 42px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.compras p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.compras input {
+    width: 350px;
+    padding: 17px 22px;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+    font-family: 'Barlow', sans-serif;
+    font-size: 17px;
+}
+
+.compras button {
+    background-color: #0e0e10;
+    color: white;
+    margin-left: 12px;
+    padding: 17px 28px;
+}
+
+.compras button:hover {
+    background-color: #1a1a1f;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: #1a1a1f;
+    height: 90px;
+}
