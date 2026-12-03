@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800;900&display=swap');
 
 /* CONFIGURAÇÕES GERAIS */
@@ -19,7 +18,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 30px 8%;
+    padding: 20px 8%;
 }
 
 .navegacao h1 {
@@ -29,13 +28,24 @@ body {
     text-transform: uppercase;
 }
 
-.navegacao nav {
+.navegacao nav ul {
     display: flex;
+    align-items: center;
     gap: 35px;
 }
 
 .navegacao li {
     list-style: none;
+}
+
+#especial {
+    background-color: #FFD60A;
+    padding: 16px 28px;
+    border-radius: 30px;
+}
+
+#cor {
+    color: black;
 }
 
 .navegacao a {
@@ -45,21 +55,12 @@ body {
     font-weight: 500;
 }
 
-.navegacao a:hover {
-    color: #FFD60A;
-}
-
 /* INÍCIO */
 .inicio {
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 60px 8%;
-    min-height: 550px;
-}
-
-.inicio > div:first-child {
-    width: 55%;
 }
 
 .inicio h3 {
@@ -73,19 +74,18 @@ body {
 }
 
 .inicio h2 {
-    font-size: 65px;
+    font-size: 150px;
     font-weight: 900;
     line-height: 1;
 }
 
-.inicio h2:nth-of-type(3),
-.inicio h2:nth-of-type(4) {
+.amarelo {
     color: #FFD60A;
 }
 
 .inicio p {
     color: #bdbdc2;
-    font-size: 19px;
+    font-size: 22px;
     line-height: 1.6;
     margin: 25px 0;
     max-width: 550px;
@@ -99,7 +99,7 @@ button {
     padding: 16px 28px;
     border-radius: 30px;
     font-family: 'Barlow', sans-serif;
-    font-size: 17px;
+    font-size: 25px;
     font-weight: 700;
     cursor: pointer;
 }
@@ -108,7 +108,7 @@ button:hover {
     background-color: white;
 }
 
-.inicio button:last-child {
+.inicio .diferente {
     background-color: transparent;
     color: white;
     border: 1px solid white;
@@ -121,8 +121,8 @@ button:hover {
 
 /* CÍRCULO E LATA */
 .circulo {
-    width: 430px;
-    height: 430px;
+    width: 525px;
+    height: 525px;
     background-color: #FFD60A;
     border-radius: 50%;
     display: flex;
@@ -132,7 +132,7 @@ button:hover {
 }
 
 .circulo img {
-    width: 330px;
+    width: 400px;
     height: auto;
     object-fit: contain;
     transform: rotate(12deg);
@@ -156,53 +156,69 @@ button:hover {
 
 /* BENEFÍCIOS */
 .beneficios {
-    padding: 90px 8%;
+    padding: 120px 8% 80px;
     text-align: center;
 }
 
-.beneficios > h2 {
-    font-size: 42px;
-    font-weight: 900;
-    margin-bottom: 50px;
+/* TÍTULO */
+.titulo_beneficios {
+    margin-bottom: 60px;
 }
 
-.beneficios > div {
-    display: flex;
-    gap: 30px;
-}
-
-.beneficios > div > div {
-    background-color: #1a1a1f;
-    padding: 40px;
-    border-radius: 15px;
-    text-align: left;
-    flex: 1;
-}
-
-.beneficios img {
-    width: 45px;
-    height: 45px;
-    object-fit: contain;
+.titulo_beneficios h3 {
+    display: inline-block;
+    width: 200px;
+    height: 5px;
+    color: #FFD60A;
+    border-radius: 10px;
     margin-bottom: 25px;
 }
 
-.beneficios h2 {
-    font-size: 25px;
+.titulo_beneficios h2 {
+    font-size: 65px;
+}
+
+.card {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.beneficios .square {
+    background-color: #1a1a1f;
+    padding:50px 35px;
+    border: 1px solid #29292f;
+    border-radius: 10px;
+    text-align: left;
+
+}
+
+.beneficios img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    margin-bottom: 30px;
+}
+
+.beneficios .square h2 {
+    font-size: 40px;
+    font-weight: 800;
     margin-bottom: 18px;
 }
 
-.beneficios p {
+.beneficios .square p {
     color: #bdbdc2;
-    font-size: 17px;
-    line-height: 1.7;
+    font-size: 22px;
+    line-height: 1.8;
 }
-
 /* SABOR */
 .sabor {
+    background-color: #1c1c1f;
     display: flex;
     align-items: center;
     gap: 80px;
-    padding: 90px 8%;
+    padding: 90px 8%; 
+    margin-top: 55px;
 }
 
 .sabor div {
@@ -211,7 +227,8 @@ button:hover {
 
 .sabor .quadrado {
     background-color: #FFD60A;
-    height: 430px;
+    height: 675px;
+    width: 550px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -219,41 +236,42 @@ button:hover {
 }
 
 .sabor img {
-    width: 85%;
-    max-width: 400px;
+    width: 650px;
+    height: 550px;
 }
 
-.sabor h2 {
-    font-size: 43px;
+.titulo_sabor h3 {
+    font-size: 20px;
     font-weight: 900;
-    line-height: 1.1;
+    margin-bottom: 25px;
+    color: #FFD60A;
 }
 
-.sabor h2:first-child {
-    color: #FFD60A;
+.titulo_sabor h2 {
+    font-size: 65px;
+    /* font-weight: 900; */
+    line-height: 1.1;
 }
 
 .sabor p {
     color: #bdbdc2;
-    font-size: 18px;
+    font-size: 15px;
     line-height: 1.8;
     margin: 25px 0;
 }
 
-.sabor ul {
+/* .sabor ul {
     list-style: none;
-}
+} */
 
 .sabor li {
     margin: 18px 0;
-    font-size: 18px;
+    font-size: 35px;
+    color:#FFD60A;
+    margin-left: 40px;
 }
-
-.sabor li::before {
-    content: "✓";
-    color: #FFD60A;
-    font-weight: bold;
-    margin-right: 15px;
+.sabor p {
+    font-size: 30px;
 }
 
 /* DEPOIMENTOS */
